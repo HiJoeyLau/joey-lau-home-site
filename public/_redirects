@@ -1,2 +1,0 @@
-# Cloudflare Pages：Vue Router history 模式的 SPA 回退，直接访问 /about 等子路由不会 404
-/*    /index.html   200
